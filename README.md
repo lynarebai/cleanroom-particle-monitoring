@@ -2,12 +2,16 @@
 
 Monitoring stations I built at CEKO Sensors (Denmark, autumn 2026) to follow the air quality of a semi-clean room from outside the room.
 
-<!-- photo of the unit: ![Unit](images/unit_photo.jpg) -->
+
 
 ## Why
 
 Particle levels in the room were only checked by hand, with a handheld reference counter (Trotec PC220). There was no history of the particle concentration saved, and people had to go into the room to read the measurements of the reference counter. The idea was to have cheap sensors logging all the time, with the values on a web page that anyone on the company Wi-Fi could open, even from outside the room.
 
+<p align="center">
+  <img src="images/trotec.jpeg" alt="Trotec PC220 reference counter" width="250"><br>
+  <em>Trotec PC220, the reference counter used for the calibration</em>
+</p>
 ## How it works
 
 Each unit is:
