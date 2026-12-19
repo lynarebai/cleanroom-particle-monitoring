@@ -6,7 +6,7 @@ Monitoring stations I built at CEKO Sensors (Denmark, autumn 2026) to follow the
 
 ## Why
 
-Particle levels in the room were only checked by hand, with a handheld reference counter (Trotec PC220). There was no history, and you had to go into the room to know anything. The idea was to have cheap sensors logging all the time, with the values on a web page that anyone on the company Wi-Fi can open.
+Particle levels in the room were only checked by hand, with a handheld reference counter (Trotec PC220). There was no history of the particle concentration saved, and people had to go into the room to read the measurements of the reference counter. The idea was to have cheap sensors logging all the time, with the values on a web page that anyone on the company Wi-Fi could open, even from outside the room.
 
 ## How it works
 
@@ -24,9 +24,7 @@ The code is written in Python, with the Pi services starting on their own after 
 
 ## Calibration
 
-The NextPM is calibrated for mass (µg/m³), not for counting particles. In the smallest bin it counted about 11 times more than the reference counter.
-
-So I placed both instruments side by side in the room and ran four 15-minute runs, then computed one correction factor per bin (reference ÷ NextPM):
+The NextPM is calibrated for mass (µg/m³), not for counting particles. In the smallest bin it counted about 11 times more than the reference counter. So I placed both instruments side by side in the room and ran four 15-minute runs, then computed one correction factor per bin (reference ÷ NextPM):
 
 ![Correction factors](images/correction_factors.png)
 
@@ -42,7 +40,7 @@ Then I checked the corrected sensor against the reference on two new runs:
 
 - A low-cost sensor can be useful, but only after checking it against a reference, in the room where it will be used.
 - With very few large particles, one or two particles can change the ISO class, so the class on the page is indicative only. An official measurement still needs a certified counter.
-- Making it easy for colleagues mattered as much as the measurement itself: clear page, files that open directly in Excel, and a short user guide.
+- Making it easy for colleagues matters as much as the measurement itself: clear page, files that open directly in Excel, and a short user guide.
 
 ## Next
 
