@@ -12,6 +12,7 @@ Particle levels in the room were only checked by hand, with a handheld reference
   <img src="images/trotec.jpeg" alt="Trotec PC220 reference counter" width="250"><br>
   <em>Trotec PC220, the reference counter used for the calibration</em>
 </p>
+
 ## How it works
 
 Each unit is:
