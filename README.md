@@ -15,6 +15,8 @@ Particle levels in the room were only checked by hand, with a handheld reference
 
 ## How it works
 
+![Wiring of one monitoring station](images/wiring.png)
+
 Each unit is:
 
 - a **NextPM** particle counter (Tera Sensor), on UART, which counts particles in 5 size bins from 0.3 to 10 µm
